@@ -18,7 +18,7 @@ jobs:
   # scanning, dependency review. Replaces lint.and.build.yml + codeql.yml +
   # security.yml.
   ci:
-    uses: netresearch/.github/.github/workflows/node-ci.yml@main
+    uses: lufox-digital/.github/.github/workflows/node-ci.yml@main
     permissions:
       actions: read
       contents: read
