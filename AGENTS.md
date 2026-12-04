@@ -17,13 +17,13 @@
 | Node            | >=20                                                                    |
 | Package manager | bun                                                                     |
 | Registry        | npm (`@netresearch` scope) + GitHub Packages                            |
-| Docs            | https://netresearch.github.io/node-magento-eqp (TypeDoc, auto-deployed) |
+| Docs            | https://lufox-digital.github.io/node-magento-eqp (TypeDoc, auto-deployed) |
 
 ### Downstream consumers
 
 | Package                                                                                                    | Dep spec | API surface used                                                                                                                                      |
 | ---------------------------------------------------------------------------------------------------------- | -------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [`@netresearch/node-red-contrib-magento-eqp`](https://github.com/netresearch/node-red-contrib-magento-eqp) | `^5.0.0` | `EQP` class, `HttpError`, `EQPStatusUpdateEvent`, `MalwareScanCompleteEvent`, `callbackService.parseCallback()`, `callbackService.registerCallback()` |
+| [`@netresearch/node-red-contrib-magento-eqp`](https://github.com/lufox-digital/node-red-contrib-magento-eqp) | `^5.0.0` | `EQP` class, `HttpError`, `EQPStatusUpdateEvent`, `MalwareScanCompleteEvent`, `callbackService.parseCallback()`, `callbackService.registerCallback()` |
 
 > **Do not break the public API** — all changes must stay semver-compatible within `^5.x`.
 
