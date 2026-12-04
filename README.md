@@ -1,12 +1,12 @@
 # @netresearch/node-magento-eqp
 
 [![npm version](https://img.shields.io/npm/v/@netresearch/node-magento-eqp?style=flat-square)](https://www.npmjs.com/package/@netresearch/node-magento-eqp)
-[![CI](https://img.shields.io/github/actions/workflow/status/netresearch/node-magento-eqp/lint.and.build.yml?branch=main&style=flat-square&label=CI)](https://github.com/netresearch/node-magento-eqp/actions/workflows/lint.and.build.yml)
-[![CodeQL](https://img.shields.io/github/actions/workflow/status/netresearch/node-magento-eqp/codeql.yml?branch=main&style=flat-square&label=CodeQL)](https://github.com/netresearch/node-magento-eqp/actions/workflows/codeql.yml)
-[![License: MIT](https://img.shields.io/npm/l/@netresearch/node-magento-eqp?style=flat-square)](https://github.com/netresearch/node-magento-eqp/blob/main/LICENSE)
+[![CI](https://img.shields.io/github/actions/workflow/status/lufox-digital/node-magento-eqp/lint.and.build.yml?branch=main&style=flat-square&label=CI)](https://github.com/lufox-digital/node-magento-eqp/actions/workflows/lint.and.build.yml)
+[![CodeQL](https://img.shields.io/github/actions/workflow/status/lufox-digital/node-magento-eqp/codeql.yml?branch=main&style=flat-square&label=CodeQL)](https://github.com/lufox-digital/node-magento-eqp/actions/workflows/codeql.yml)
+[![License: MIT](https://img.shields.io/npm/l/@netresearch/node-magento-eqp?style=flat-square)](https://github.com/lufox-digital/node-magento-eqp/blob/main/LICENSE)
 [![Node.js](https://img.shields.io/node/v/@netresearch/node-magento-eqp?style=flat-square)](https://nodejs.org)
 [![TypeScript](https://img.shields.io/badge/TypeScript-strict-blue?style=flat-square)](https://www.typescriptlang.org/)
-[![Documentation](https://img.shields.io/badge/docs-TypeDoc-green?style=flat-square)](https://netresearch.github.io/node-magento-eqp)
+[![Documentation](https://img.shields.io/badge/docs-TypeDoc-green?style=flat-square)](https://lufox-digital.github.io/node-magento-eqp)
 
 TypeScript API wrapper for the [Adobe Commerce Marketplace EQP API](https://developer.adobe.com/commerce/marketplace/guides/eqp/v1/).
 
@@ -78,11 +78,11 @@ const { EQP } = require('@netresearch/node-magento-eqp');
 
 ## API documentation
 
-Full API documentation is available at [netresearch.github.io/node-magento-eqp](https://netresearch.github.io/node-magento-eqp).
+Full API documentation is available at [lufox-digital.github.io/node-magento-eqp](https://lufox-digital.github.io/node-magento-eqp).
 
 ## Related packages
 
-- [`@netresearch/node-red-contrib-magento-eqp`](https://github.com/netresearch/node-red-contrib-magento-eqp) — Node-RED nodes for Magento EQP callbacks
+- [`@netresearch/node-red-contrib-magento-eqp`](https://github.com/lufox-digital/node-red-contrib-magento-eqp) — Node-RED nodes for Magento EQP callbacks
 
 ## Contributing
 
@@ -90,4 +90,4 @@ Contributions, issues, and feature requests are welcome. See the [contributing g
 
 ## License
 
-[MIT](LICENSE) - Netresearch DTT GmbH
+[MIT](LICENSE) - Lufox Digital GmbH
