@@ -6,7 +6,7 @@
 #
 # Thin caller of the shared node-release reusable: build, npm publish (OIDC
 # Trusted Publishing, no token), the GitHub Packages pass, and the GitHub
-# Release all live in netresearch/.github. Zero step-level `uses:`.
+# Release all live in lufox-digital/.github. Zero step-level `uses:`.
 #
 # THE FILENAME MUST STAY release.when-tagged.yml. npm Trusted Publishing
 # validates the CALLER workflow's filename, not the reusable that runs
@@ -30,7 +30,7 @@ permissions: {}
 
 jobs:
   release:
-    uses: netresearch/.github/.github/workflows/node-release.yml@main
+    uses: lufox-digital/.github/.github/workflows/node-release.yml@main
     permissions:
       contents: write
       id-token: write
